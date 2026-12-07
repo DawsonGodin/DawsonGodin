@@ -1,22 +1,17 @@
-## Hi there, I'm Dawson 👋
+# Dawson Godin
 
-### I'm a Developer!
+I design, build and run web products. I started as a graphic designer at Sonoran Software, moved into engineering, and led Sonoran CMS from 2022 to 2026. Now I run my own products at [Euphoric Software](https://euphoric.software).
 
-- I’m currently working on a Community Management System!
-- I’m currently learning Vue.js, Quasar, TypeScript, PostgreSQL, & CockroachDB
-- 2022 Goals: Complete and release a SaaS, Contribute to more Open Source Projects and to enhance my TS skills.
+### What I'm building
 
-### Spotify Playing 🎧
-[<img src="https://githup-profile-spotify-ic4plvz31.vercel.app/api/spotify" alt="Dawson Godin Spotify Playing" width="350" />](https://open.spotify.com/user/xgodify)
+- **[Kithnote](https://kithnote.app)**: a free notebook for Windows and the web, with optional end-to-end encrypted sync. TypeScript, React, Electron, Cloudflare Workers.
+- **[Euphoric POV](https://pov.euphoric.software)**: watch up to nine roleplay streams side by side, or rewind a moment from every angle. Go, SQLite.
+- **[Copium](https://copium.pics)**: image and clip hosting with links that play in Discord. Vue, Node.js, SQLite.
 
-### Languages and Tools:
+Most of my code is in private repositories. The [case studies on my site](https://dawsongodin.com/#work) explain how these work.
 
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][profile]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][profile]
-[<img align="left" alt="Typescript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" />][profile]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][profile]
-[<img align="left" alt="Vue.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png" />][profile]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][profile]
-[<img align="left" alt="PostgreSQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" />][profile]
+### Get in touch
 
-[profile]: https://github.com/DawsonGodin
+I'm open to roles and client projects.
+
+[dawsongodin.com](https://dawsongodin.com) · [contact@dawsongodin.com](mailto:contact@dawsongodin.com) · [LinkedIn](https://www.linkedin.com/in/dawson-godin-4a2743163/)
